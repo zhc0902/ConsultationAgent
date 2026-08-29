@@ -1,0 +1,22 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Build outputs
+target/
+*.class
+*.jar
+*.war
+
+# Logs
+*.log
+logs/
+
+# Maven wrapper target
+.mvn/wrapper/maven-wrapper.jar
+
+# OS
+Thumbs.db
+Desktop.ini
